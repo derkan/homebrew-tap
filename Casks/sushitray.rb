@@ -9,8 +9,8 @@
 #   SHA=$(curl -sL "https://github.com/derkan/SushiTray/releases/download/v${VERSION}/SushiTray-${VERSION}.zip" | shasum -a 256 | awk '{print $1}')
 
 cask "sushitray" do
-  version "1.1.5"
-  sha256 "9355e2c1801d4ba91fece41b8bbbbc6a13d5b931a2eb3c586cca9b26979479a7"
+  version "1.2.0"
+  sha256 "e87f0da00b278bafbf928ab5b3138498c17d59e158a23e50d7402879be2f2f39"
 
   url "https://github.com/derkan/SushiTray/releases/download/v#{version}/SushiTray-#{version}.zip"
   name "SushiTray"
